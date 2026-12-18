@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base=import.meta.env.BASE_URL;
+---
+<BaseLayout lang="en" title="Support | Dixon Algo Tools" description="How to request technical support for Dixon Algo Tools products.">
+<section><div class="container"><div class="prose"><p class="eyebrow">Dixon Algo Tools</p><h1>Technical support</h1><p>This page explains what to include so that a reported issue can be understood and reproduced efficiently.</p>
+<div class="notice"><strong>Important:</strong> never share passwords, account credentials, 2FA codes, activation data, tokens, API keys, full account numbers or other private information.</div>
+<h2>Before requesting help</h2><ol><li>Confirm that you use the latest product version installed from MQL5 Market.</li><li>Review the relevant manual and troubleshooting section.</li><li>Verify the symbol, timeframe and broker-time configuration.</li><li>Reload the indicator after changing important inputs.</li><li>For time-related issues, compare server time with New York time.</li></ol>
+<h2>Required information</h2><p>Please include:</p><ul><li><strong>Product name and version.</strong></li><li><strong>MetaTrader 5 build.</strong> Find it under Help → About.</li><li><strong>Symbol and timeframe.</strong> For example, EURUSD M15.</li><li><strong>Broker and account type,</strong> without account numbers or credentials.</li><li><strong>Time configuration.</strong> Selected model and UTC/broker-to-New-York offsets.</li><li><strong>Reproduction steps.</strong> What you did, expected and observed.</li><li><strong>Inputs screenshot.</strong> Relevant parameters must be visible.</li><li><strong>Chart screenshot.</strong> Include date, time, symbol and reported behavior.</li><li><strong>Experts/Journal messages,</strong> when an error is shown; hide private details.</li></ul>
+<h2>Request template</h2><pre><code>Product and version:
+MT5 build:
+Broker (no account number):
+Symbol and timeframe:
+Observed date and time:
+Time configuration:
+Steps to reproduce:
+Expected result:
+Observed result:
+Screenshots attached: Yes / No
+Experts/Journal messages:</code></pre>
+<h2>Official channels</h2><p>For a purchased product, preferably use its official MQL5 discussion:</p><ul><li><a href="https://www.mql5.com/en/market/product/214838/comments" target="_blank" rel="noopener"><strong>New York Day Structure — MQL5 discussion ↗</strong></a></li><li><a href="https://www.mql5.com/en/market/product/214853/comments" target="_blank" rel="noopener"><strong>Trading Session Killzones — MQL5 discussion ↗</strong></a></li></ul><p>You may also visit the <a href="https://www.mql5.com/en/users/dixon.22martinez" target="_blank" rel="noopener">official MQL5 developer profile ↗</a>.</p>
+<h2>Support scope</h2><p>Support covers installation, inputs, display, documented behavior and reproducible defects. It does not include signals, entry recommendations, personalized trade management, account setup or guarantees of results.</p>
+<h2>Related manuals</h2><div class="actions"><a class="btn primary" href={`${base}en/documentation/`}>Open documentation</a><a class="btn" href="https://www.youtube.com/@DixonAlgoTools" target="_blank" rel="noopener">YouTube tutorials ↗</a></div>
+</div></div></section>
+</BaseLayout>

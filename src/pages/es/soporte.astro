@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base=import.meta.env.BASE_URL;
+---
+<BaseLayout lang="es" title="Soporte | Dixon Algo Tools" description="Guía para solicitar soporte técnico de los productos Dixon Algo Tools.">
+<section><div class="container"><div class="prose"><p class="eyebrow">Dixon Algo Tools</p><h1>Soporte técnico</h1><p>Esta página explica qué información debes incluir para que podamos comprender y reproducir un problema con mayor rapidez.</p>
+<div class="notice"><strong>Importante:</strong> no compartas contraseñas, credenciales de cuenta, códigos 2FA, datos de activación, tokens, claves API, número completo de cuenta ni otra información privada.</div>
+<h2>Antes de solicitar ayuda</h2><ol><li>Confirma que utilizas la versión más reciente del producto instalada desde MQL5 Market.</li><li>Revisa el manual correspondiente y su sección de solución de problemas.</li><li>Comprueba el símbolo, la temporalidad y la configuración horaria del bróker.</li><li>Reinicia el indicador después de cambiar parámetros importantes.</li><li>Si el problema depende de horarios, compara la hora del servidor con Nueva York.</li></ol>
+<h2>Información necesaria</h2><p>Incluye lo siguiente en tu mensaje:</p><ul><li><strong>Nombre y versión del producto.</strong></li><li><strong>Build de MetaTrader 5.</strong> Puedes consultarlo en Ayuda → Acerca de.</li><li><strong>Símbolo y temporalidad.</strong> Por ejemplo, EURUSD M15.</li><li><strong>Nombre del bróker y tipo de cuenta,</strong> sin publicar números ni credenciales.</li><li><strong>Configuración horaria.</strong> Modelo seleccionado y offsets UTC/bróker–Nueva York.</li><li><strong>Pasos para reproducirlo.</strong> Qué hiciste, qué esperabas y qué ocurrió.</li><li><strong>Captura de Inputs.</strong> Deben verse los parámetros relevantes.</li><li><strong>Captura del gráfico.</strong> Debe mostrar fecha, hora, símbolo y comportamiento reportado.</li><li><strong>Mensajes de Experts/Journal,</strong> si aparece un error; oculta información privada.</li></ul>
+<h2>Plantilla de solicitud</h2><pre><code>Producto y versión:
+Build de MT5:
+Bróker (sin número de cuenta):
+Símbolo y temporalidad:
+Fecha y hora observada:
+Configuración horaria:
+Pasos para reproducir:
+Resultado esperado:
+Resultado observado:
+Capturas adjuntas: Sí / No
+Mensajes en Experts/Journal:</code></pre>
+<h2>Canales oficiales</h2><p>Para soporte de un producto comprado, utiliza preferiblemente su discusión oficial en MQL5:</p><ul><li><a href="https://www.mql5.com/es/market/product/214838/comments" target="_blank" rel="noopener"><strong>New York Day Structure — Discusión en MQL5 ↗</strong></a></li><li><a href="https://www.mql5.com/es/market/product/214853/comments" target="_blank" rel="noopener"><strong>Trading Session Killzones — Discusión en MQL5 ↗</strong></a></li></ul><p>También puedes consultar el <a href="https://www.mql5.com/es/users/dixon.22martinez" target="_blank" rel="noopener">perfil oficial del desarrollador en MQL5 ↗</a>.</p>
+<h2>Alcance del soporte</h2><p>El soporte cubre instalación, parámetros, visualización, comportamiento documentado y reproducción de posibles defectos. No incluye señales, recomendaciones de entrada, gestión personalizada de operaciones, configuración de cuentas ni garantías de resultados.</p>
+<h2>Manuales relacionados</h2><div class="actions"><a class="btn primary" href={`${base}es/documentacion/`}>Abrir documentación</a><a class="btn" href="https://www.youtube.com/@DixonAlgoTools" target="_blank" rel="noopener">Tutoriales en YouTube ↗</a></div>
+</div></div></section>
+</BaseLayout>
