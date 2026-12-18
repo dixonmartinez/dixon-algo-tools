@@ -1,0 +1,8 @@
+---
+import BaseLayout from './BaseLayout.astro';
+const {frontmatter}=Astro.props;
+const lang=frontmatter.lang||'es';
+---
+<BaseLayout title={`${frontmatter.title} | Dixon Algo Tools`} description={frontmatter.description||frontmatter.title} lang={lang}>
+<div class="container"><article class="prose"><p class="eyebrow">{lang==='es'?'Documentación':'Documentation'}</p><slot/><div class="notice">{lang==='es'?'Esta herramienta no proporciona señales ni garantiza resultados. Verifica los horarios, datos y parámetros de tu bróker.':'This tool provides no signals and guarantees no results. Verify broker times, data and settings.'}</div></article></div>
+</BaseLayout>

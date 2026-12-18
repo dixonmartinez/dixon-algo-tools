@@ -1,0 +1,11 @@
+---
+import '../styles/global.css';
+const {title='Dixon Algo Tools',description='Clear tools for structured chart analysis',lang='es',alternate='/en/'}=Astro.props;
+const base=import.meta.env.BASE_URL;
+const canonical=new URL(Astro.url.pathname,Astro.site);
+---
+<!doctype html><html lang={lang}><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><meta name="description" content={description}/><link rel="canonical" href={canonical}/><link rel="icon" href={`${base}images/brand/mark.png`}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:type" content="website"/><meta property="og:image" content={`${Astro.site}${base}images/brand/avatar.png`}/><title>{title}</title></head><body>
+<header class="nav"><div class="container navin"><a class="brand" href={`${base}${lang}/`}><img src={`${base}images/brand/mark.png`} alt="DA"/>DIXON ALGO TOOLS</a><nav class="links"><a href={`${base}${lang}/#products`}>{lang==='es'?'Productos':'Products'}</a><a href={`${base}${lang}/documentacion/`}>{lang==='es'?'Documentación':'Documentation'}</a><a href="https://www.youtube.com/@DixonAlgoTools" target="_blank" rel="noopener">YouTube</a><a href="https://www.mql5.com/es/users/dixon.22martinez" target="_blank" rel="noopener">MQL5</a></nav><div class="lang"><a href={`${base}es/`} aria-current={lang==='es'}>ES</a><a href={`${base}en/`} aria-current={lang==='en'}>EN</a></div></div></header>
+<main><slot/></main>
+<footer class="footer"><div class="container foot"><div><strong>Dixon Algo Tools</strong><br/>{lang==='es'?'Herramientas claras para análisis estructurado.':'Clear tools for structured chart analysis.'}</div><div>{lang==='es'?'Herramientas educativas y de análisis. No son asesoría financiera.':'Educational and analysis tools. Not financial advice.'}<br/>© {new Date().getFullYear()} Dixon Martinez</div></div></footer>
+</body></html>
